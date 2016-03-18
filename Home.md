@@ -1,2 +1,3 @@
 Welcome to the rsdn wiki!
-[shibboleth_vhost]
+
+[Shibboleth settings](Shibboleth-Vhost)
